@@ -1,0 +1,58 @@
+{
+  "workbook": {
+    "file": "data/41586_2022_4898_MOESM5_ESM.xlsx",
+    "sha256": "4a71f8400387dc09099a539240597aa433d7ba3ca2a479fe5b35de633dc2713c",
+    "bytes": 1865149,
+    "sheets": [
+      "Sheet1"
+    ],
+    "rows": 5764,
+    "columns": 18
+  },
+  "header_claim": "Supplementary Table 3: Quantitative proteomics and translation changes in CD44/CD36 high (positive) and low (negative) populations isolated from tumouroids. Ratios of the indicated CD44/CD36 sub-populations were calculated. Unpaired, two-sided Student\u2019s t test where P values were adjusted by Benjamini-Hochberg FDR correction is shown.",
+  "data_rows": 5762,
+  "p_value_columns": {
+    "N": "pos/pos vs neg/neg",
+    "P": "pos/neg vs neg/neg",
+    "R": "pos/pos vs pos/neg"
+  },
+  "ttest_formulas": {
+    "total": 17286,
+    "fourth_argument_1_paired": 17286,
+    "fourth_argument_2_or_3_unpaired": 0,
+    "formula_cells_in_P_columns": 17286
+  },
+  "fdr_or_benjamini_formula_cells": 0,
+  "cached_p_values": {
+    "numeric": 16759,
+    "equals_scipy_paired_ttest_within_1e-8": 16759,
+    "equals_scipy_unpaired_ttest_within_1e-8": 0,
+    "max_abs_diff_vs_paired": 4.1391723382133705e-11,
+    "max_abs_diff_vs_unpaired": 0.8707622333112637
+  },
+  "error_cells_in_p_columns": {
+    "N": 169,
+    "P": 183,
+    "R": 175
+  },
+  "examples_full_precision": [
+    {
+      "cell": "N3",
+      "cached": 0.07692810615004031,
+      "paired": 0.07692810615004042,
+      "unpaired": 0.10309452357812911
+    },
+    {
+      "cell": "P3",
+      "cached": 0.31708100750375,
+      "paired": 0.31708100750375,
+      "unpaired": 0.3475250209471062
+    },
+    {
+      "cell": "R3",
+      "cached": 0.2144539474000421,
+      "paired": 0.21445394740004226,
+      "unpaired": 0.14974839300997683
+    }
+  ]
+}
